@@ -1,0 +1,93 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Fraunces";
+}
+
+.container
+{
+    max-width: 1130px;
+    margin: 0 auto;
+}
+
+
+.hiro-section__top
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 120px;
+}
+
+.hiro-section__top-info h1
+{
+    font-weight: 400;
+    font-size: 58px;
+    line-height: 110%;
+    color: #1f1f1f;
+    margin-bottom: 21px;
+    width: 485px;
+}
+
+.hiro-section__top-info p
+{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    color: #1f1f1f;
+    margin-bottom: 32px;
+    width: 350px;
+}
+
+.hiro-section__top-link a
+{
+    text-decoration: none;
+    padding: 8px 32px;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    text-align: center;
+    color: #fff;
+    font-family: "Inter";
+}
+
+.hiro-section__top-link a:first-child
+{
+    background-color: #0070A0;
+}
+
+.hiro-section__top-link a:last-child
+{
+    color: #0070A0;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.hiro-section__bottom h3
+{
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 156%;
+    text-align: center;
+    color: #1f1f1f;
+    margin-bottom: 20px;
+    font-family: "Inter";
+}
+
+.hiro-section__bottom nav
+{
+    display: flex;
+    gap: 60px;
+    margin-left: 200px;
+}
+
+
+.hiro-section__top-link
+{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
